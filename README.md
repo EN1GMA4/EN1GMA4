@@ -1,29 +1,31 @@
 # ENIGMA
 
-**Backend & security engineer — PHP / Symfony, C#**
+**Backend & Security Engineer**
 
 > Every answer was already in the message. You were missing the key.
 
-I build backend systems and I break them. On one side: ERP platforms, payment integrations and the APIs businesses run on. On the other: reverse engineering, application hardening and finding the holes before someone else does.
+I design and operate backend systems, and I assess them from an attacker's perspective. My work spans application security, reverse engineering, and the PHP/Symfony and C# systems beneath them.
 
-Interfaces I leave to others. The interesting part never had a screen.
+### Application security
 
-### What I work on
+Source-level review and testing for injection, cross-site scripting, and authentication and authorization flaws. Threat modelling, remediation, and hardening of production services.
 
-**Backend & ERP.** Symfony and PHP services, multi-currency ledgers, stock and payments, role-based access and audit trails, automated deployments on Linux.
+### Reverse engineering
 
-**Application security.** SQL injection, XSS and auth-bypass testing and hardening; permission models that hold up; encrypted backups.
+Android and .NET internals: runtime instrumentation, anti-tamper and anti-debug, repackaging and protection.
 
-**Reverse engineering.** Android and .NET internals — runtime instrumentation, anti-tamper and anti-debug, app repackaging and protection — on my own software and test targets.
+### Backend engineering
+
+Symfony/PHP and C# services: ERP and multi-tenant platforms, transactional and financial data integrity, role-based access control, audit logging, and automated deployment on Linux.
 
 ### Open source
 
-[**FastPay-Bundle**](https://github.com/EN1GMA4/FastPay-Bundle) — PHP library for the FastPay payment gateway: payment, validation and refunds. MIT.<br>
-[**ADMB**](https://github.com/EN1GMA4/ADMB) — Discord bot for managing ARK servers. Unmaintained.
+[**FastPay-Bundle**](https://github.com/EN1GMA4/FastPay-Bundle) — PHP integration for the FastPay payment gateway. MIT.<br>
+[**ADMB**](https://github.com/EN1GMA4/ADMB) — Discord bot for ARK server administration. Archived.
 
-### Technologies
+### Stack
 
-PHP · Symfony · Doctrine · MariaDB · C# · Java · Python · Linux · Ansible · Proxmox
+PHP · Symfony · Doctrine · MariaDB · C# · Java · Python · Linux · Ansible
 
 <br>
 
@@ -31,4 +33,4 @@ PHP · Symfony · Doctrine · MariaDB · C# · Java · Python · Linux · Ansibl
 ZKGJL TEWQU GUUBQ LZNSP
 ```
 
-<sub>Enigma I, reflector B, rotors I II III, rings 01 01 01, start KEY</sub>
+<sub>Enigma I · reflector B · rotors I II III · rings 01 01 01 · start KEY</sub>
